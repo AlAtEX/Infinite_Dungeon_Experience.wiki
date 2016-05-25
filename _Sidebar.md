@@ -1,1 +1,1 @@
-This is a test sidebar.
+Note: You can save after leveling up or a store.
